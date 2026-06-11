@@ -1,0 +1,66 @@
+{
+  "usuarios": [
+    {
+      "id": "user_01",
+      "usuario": "AlphaGamer",
+      "email": "alpha@vortex.com",
+      "contrasena": "secret123",
+      "puntos_xp": 500
+    },
+    {
+      "id": "user_02",
+      "usuario": "CyberPunk99",
+      "email": "cyber@vortex.com",
+      "contrasena": "vortex2026",
+      "puntos_xp": 0
+    }
+  ],
+  "juegos": [
+    {
+      "id": "game_01",
+      "titulo": "Neon Nexus 2077",
+      "genero": "Action RPG",
+      "ano_lanzamiento": "2024",
+      "descripcion": "Un juego de rol de acción en un futuro distópico controlado por corporaciones.",
+      "imagen_url": "https://api.vortexapp.com/images/neon_nexus.jpg",
+      "calificacion_promedio": 4.7
+    },
+    {
+      "id": "game_02",
+      "titulo": "Raccoon Infection",
+      "genero": "Survival Horror",
+      "ano_lanzamiento": "2019",
+      "descripcion": "Sobrevive al brote de un virus mutante en una comisaría abandonada.",
+      "imagen_url": "https://api.vortexapp.com/images/raccoon.jpg",
+      "calificacion_promedio": 4.9
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": "review_01",
+      "usuario_id": "user_01",
+      "juego_id": "game_01",
+      "puntaje": 5,
+      "comentario": "Increíble apartado visual y jugabilidad fluida."
+    },
+    {
+      "id": "review_02",
+      "usuario_id": "user_02",
+      "juego_id": "game_01",
+      "puntaje": 4,
+      "comentario": "Muy buen juego, aunque encontré un par de bugs visuales."
+    }
+  ],
+  "solicitudes": [
+    {
+      "id": "req_01",
+      "usuario_id": "user_01",
+      "titulo_juego": "Cyber Nexus 2077",
+      "genero": "Action RPG",
+      "ano_lanzamiento": "2024",
+      "descripcion": "Briefly describe the gameplay and core mechanics...",
+      "imagen_url": "https://api.vortexapp.com/images/placeholder.jpg",
+      "estado": "pendiente"
+    }
+  ]
+}
